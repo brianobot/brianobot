@@ -3,9 +3,9 @@
 
 ## Recent Open Source Activities ⚡️
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#6](https://github.com/brianobot/advent-of-code-solutions/pull/6) in [brianobot/advent-of-code-solutions](https://github.com/brianobot/advent-of-code-solutions)
-2. 💪 Opened PR [#6](https://github.com/brianobot/advent-of-code-solutions/pull/6) in [brianobot/advent-of-code-solutions](https://github.com/brianobot/advent-of-code-solutions)
-3. 🎉 Merged PR [#49](https://github.com/brianobot/learning_rust/pull/49) in [brianobot/learning_rust](https://github.com/brianobot/learning_rust)
+1. 🎉 Merged PR [#8](https://github.com/brianobot/advent-of-code-solutions/pull/8) in [brianobot/advent-of-code-solutions](https://github.com/brianobot/advent-of-code-solutions)
+2. 💪 Opened PR [#8](https://github.com/brianobot/advent-of-code-solutions/pull/8) in [brianobot/advent-of-code-solutions](https://github.com/brianobot/advent-of-code-solutions)
+3. 🎉 Merged PR [#7](https://github.com/brianobot/advent-of-code-solutions/pull/7) in [brianobot/advent-of-code-solutions](https://github.com/brianobot/advent-of-code-solutions)
 <!--END_SECTION:activity-->
 
 ## 📈 GitHub Stats  
